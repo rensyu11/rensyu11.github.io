@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <title>料金シミュレーション | Sample Company</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/favicon.ico">
+  <script src="/js/header.js" defer></script>
+  <script src="js/simulation.js" defer></script>
+  <script src="js/footer.js" defer></script>
+</head>
+
+
+<body>
+
+  <div id="header"></div>
+
+  <h1 class="sim-title">料金シミュレーション</h1>
+
+  <!-- ステップ1 -->
+  <div class="step-block" id="step1">
+    <h2>ステップ1　現在ご利用中のエリアを選択してください</h2>
+    <div class="area-options">
+      <div class="area-option" data-area="東日本">東日本</div>
+      <div class="area-option" data-area="西日本">西日本</div>
+    </div>
+  </div>
+
+  <!-- ステップ2 -->
+  <div class="step-block step2" id="step2">
+    <h2>ステップ2　ご利用人数を選択してください</h2>
+    <div class="people-control">
+      <button id="minus">-1</button>
+      <select id="people"></select>
+      <button id="plus">+1</button>
+    </div>
+  </div>
+
+  <!-- 選択内容表示 -->
+  <div class="step-block" id="selection">
+    <h2>選択内容</h2>
+    <div class="selection-display" id="selection-display">エリアと人数を選択してください</div>
+  </div>
+
+  <!-- シミュレーションボタン -->
+  <div class="step-block">
+    <button class="simulate" id="simulate">この内容でシミュレーションする</button>
+    <div>シミュレーション結果:</div> 
+    <div class="result" id="result"></div>
+  </div>
+
+
+  <div id="footer"></div>
+
+</body>
+
+</html>
